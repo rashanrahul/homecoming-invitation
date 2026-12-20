@@ -25,7 +25,7 @@
   padding: clamp(5rem, 10vw, 9rem) clamp(1.5rem, 8vw, 8rem);
   background:
     radial-gradient(circle at 15% 15%, rgb(242 123 104 / 20%), transparent 25rem),
-    linear-gradient(125deg, #321021 0%, #4b1735 58%, #71334d 100%);
+    linear-gradient(125deg, var(--wine), var(--wine-soft));
   color: var(--cream);
 }
 
@@ -290,8 +290,8 @@
   overflow: hidden;
   padding: clamp(5rem, 9vw, 7rem) 1.5rem;
   background:
-    radial-gradient(ellipse at 10% 110%, rgb(255 213 189 / 38%), transparent 40%),
-    linear-gradient(135deg, #e56861, #bc4760);
+    radial-gradient(circle at 15% 15%, rgb(242 123 104 / 16%), transparent 25rem),
+    linear-gradient(125deg, var(--wine), var(--wine-soft));
   color: var(--cream);
   text-align: center;
 }
@@ -355,8 +355,8 @@
 .countdown-section {
   padding: clamp(5rem, 9vw, 7rem) 1.5rem;
   background:
-    radial-gradient(circle at 50% 0%, rgb(242 123 104 / 18%), transparent 26rem),
-    var(--wine);
+    radial-gradient(circle at 15% 15%, rgb(242 123 104 / 16%), transparent 25rem),
+    linear-gradient(125deg, var(--wine), var(--wine-soft));
   color: var(--cream);
   text-align: center;
 }
@@ -402,7 +402,9 @@
 
 .gallery-section {
   padding: clamp(5rem, 9vw, 7rem) 1.5rem;
-  background: #351226;
+  background:
+    radial-gradient(circle at 15% 15%, rgb(242 123 104 / 16%), transparent 25rem),
+    linear-gradient(125deg, var(--wine), var(--wine-soft));
   color: var(--cream);
   text-align: center;
 }
@@ -581,8 +583,8 @@
 .rsvp-section {
   padding: clamp(5rem, 9vw, 7rem) 1.5rem;
   background:
-    radial-gradient(circle at 10% 0%, rgb(242 123 104 / 19%), transparent 24rem),
-    linear-gradient(135deg, #42142e, #2e1027);
+    radial-gradient(circle at 15% 15%, rgb(242 123 104 / 16%), transparent 25rem),
+    linear-gradient(125deg, var(--wine), var(--wine-soft));
   color: var(--cream);
   text-align: center;
 }
@@ -646,7 +648,9 @@
   position: relative;
   overflow: hidden;
   padding: 5rem 1.5rem 3rem;
-  background: #29101f;
+  background:
+    radial-gradient(circle at 15% 15%, rgb(242 123 104 / 16%), transparent 25rem),
+    linear-gradient(125deg, var(--wine), var(--wine-soft));
   color: var(--cream);
   text-align: center;
 }
@@ -713,6 +717,38 @@
   gap: 0.5rem;
 }
 
+.footer-credit {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  border-top: 1px solid rgb(240 191 104 / 18%);
+  padding: 0.8rem 1.25rem;
+  background: #1f0b17;
+  color: rgb(255 248 236 / 72%);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.footer-credit span {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.footer-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--cream);
+  text-decoration: none;
+}
+
+.footer-credit a:hover {
+  color: var(--coral-light);
+}
+
 .envelope-page {
   position: relative;
   display: grid;
@@ -721,7 +757,8 @@
   overflow: hidden;
   padding: 2rem 1.25rem;
   background:
-    linear-gradient(120deg, rgb(46 16 39 / 94%), rgb(63 16 38 / 84%)),
+    radial-gradient(circle at 15% 15%, rgb(242 123 104 / 16%), transparent 25rem),
+    linear-gradient(125deg, var(--wine), var(--wine-soft)),
     url("/images/couple1.jpg") center 42% / cover;
   color: var(--cream);
 }
@@ -895,6 +932,11 @@
 }
 
 @media (max-width: 760px) {
+  .footer-credit {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
   .hero-section {
     min-height: 900px;
     align-items: flex-end;
